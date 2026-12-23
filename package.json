@@ -1,0 +1,59 @@
+{
+  "name": "nanite-swarm",
+  "version": "1.6.7",
+  "description": "Zero-worktree parallel TypeScript, JavaScript/JSX, Vite, and Next.js nanite-swarm engine: shared-memory compiler daemon, 1-hop prompt slicing, blast-radius caller finder, crash-atomic WAL undo, MCP server, and 3-wave runner (1:1 mirror of swarm-repo).",
+  "license": "MIT",
+  "author": "Jake Krajewski",
+  "homepage": "https://nanites.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sachio222/nanite-swarm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sachio222/nanite-swarm/issues"
+  },
+  "keywords": [
+    "nanites",
+    "nanite-swarm",
+    "mcp",
+    "multi-agent",
+    "typescript",
+    "vite",
+    "nextjs",
+    "react",
+    "jsx",
+    "tsx",
+    "compiler",
+    "mvcc",
+    "git-worktree",
+    "coding-agents"
+  ],
+  "type": "module",
+  "bin": {
+    "nanite-swarm": "bin/nanite-swarm.mjs"
+  },
+  "exports": {
+    ".": "./src/engine.mjs",
+    "./runner": "./src/runner.mjs",
+    "./mcp": "./src/mcp.mjs",
+    "./init": "./src/init.mjs",
+    "./adapters": "./src/adapters.mjs",
+    "./contracts": "./src/contracts.mjs",
+    "./observability": "./src/observability.mjs"
+  },
+  "files": [
+    "bin/**",
+    "src/**",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.10.0"
+  },
+  "dependencies": {
+    "typescript": ">=5.5.0 <7.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/smoke.test.mjs"
+  }
+}
