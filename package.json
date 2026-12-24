@@ -1,6 +1,6 @@
 {
   "name": "nanite-swarm",
-  "version": "1.6.7",
+  "version": "1.6.8",
   "description": "Zero-worktree parallel TypeScript, JavaScript/JSX, Vite, and Next.js nanite-swarm engine: shared-memory compiler daemon, 1-hop prompt slicing, blast-radius caller finder, crash-atomic WAL undo, MCP server, and 3-wave runner (1:1 mirror of swarm-repo).",
   "license": "MIT",
   "author": "Jake Krajewski",
