@@ -1,7 +1,7 @@
 {
   "name": "nanite-swarm",
-  "version": "1.7.0",
-  "description": "Zero-worktree parallel TypeScript, JavaScript/JSX, Vite, and Next.js nanite-swarm engine: shared-memory compiler daemon, 1-hop prompt slicing, blast-radius caller finder, crash-atomic WAL undo, MCP server, and 3-wave runner (1:1 mirror of swarm-repo).",
+  "version": "1.7.1",
+  "description": "Zero-worktree parallel TypeScript, JavaScript/ESM, Vite, Next.js, and Python nanite-swarm engine: multi-agent Air-Traffic Control Tower, 1-hop AST slicing, sub-file keyed sharding, RAM blast-radius checker, crash-atomic WAL undo, and MCP server (1:1 mirror of swarm-repo).",
   "license": "MIT",
   "author": "Jake Krajewski",
   "homepage": "https://nanites.dev",
